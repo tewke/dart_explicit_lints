@@ -1,0 +1,9 @@
+name: dart_explicit_lints
+description: A collection of custom linting rules to enforce stricter patterns and readability in Dart.
+version: 0.1.0
+environment:
+  sdk: '>=3.10.1 <4.0.0'
+
+dependencies:
+  analyzer: any
+  analysis_server_plugin: ^0.3.0
